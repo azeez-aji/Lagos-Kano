@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Clearway",
+      "hasCanvas": false,
+      "bodyTextLen": 956,
+      "bodyTextHash": "7b17d87ddc0a61cedde680ffaa9c666f82bd534770a52c9c5bce26580b4bf06a",
+      "bodyTextPrefix": "Clearway Somolu → Ikeja → Kano 08:03 Lagos time AIR PEACE · DOME",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Clearway",
+      "hasCanvas": false,
+      "bodyTextLen": 956,
+      "bodyTextHash": "7b17d87ddc0a61cedde680ffaa9c666f82bd534770a52c9c5bce26580b4bf06a",
+      "bodyTextPrefix": "Clearway Somolu → Ikeja → Kano 08:03 Lagos time AIR PEACE · DOME",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
